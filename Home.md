@@ -9,7 +9,7 @@ AGAR stands for Arcade Games Analysis & Repair, an arcade game monitoring and re
 - Check the screenshots !
 
 **[Downloads](https://bitbucket.org/Runik/agar/downloads/)** | 
-**[Screenshots](https://bitbucket.org/Runik/agar/wiki/Screenshots/)** | 
+**[Screenshots](https://github.com/rtoumazet/agar/wiki/Screenshots)** | 
 **[ReleaseNotes](https://bitbucket.org/Runik/agar/wiki/ReleaseNotes/)**
 
 ## Inner workings
