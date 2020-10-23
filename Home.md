@@ -16,5 +16,5 @@ AGAR stands for Arcade Games Analysis & Repair, an arcade game monitoring and re
 AGAR is developed using C++, and [Ultimate++](http://ultimatepp.org) framework.
 
 ## Supported platforms
-- Windows XP, Vista, 7
+- Windows XP, Vista, 7, 10
 - Linux
