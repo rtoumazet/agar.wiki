@@ -1,3 +1,9 @@
+**Version 1.2.1**
+
+[[images/1_2_1_progress.png]]
+
+[[images/1_2_1_fullsize_image.png]]
+
 **Version 1.2**
 
 [[images/1_2_pictures.PNG]]
