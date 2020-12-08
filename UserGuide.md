@@ -1,3 +1,8 @@
+- [File](#file)
+- [PCB](#pcb)
+    + [PCB entry](#pcb-entry)
+- [Options](#options)
+
 # File
 
 The **File** menu regroups application data that can be dynamically changed. Most of the time a double left click on a record edits it directly in the array, while a right click leads to a context menu appearance allowing to add, edit or remove a record.
