@@ -89,5 +89,5 @@ When *No resize* isn't checked, provided *Width* and *Height* values will be use
 * **Default values** defines the values displayed in options or drop-down lists (PCB faults, states or types). You can even customize text and background colors for *PCB states*.
 
 [[images/ug_faults.png]]
-[[images/ug_states.png]]
 [[images/ug_types.png]]
+[[images/ug_states.png]]
