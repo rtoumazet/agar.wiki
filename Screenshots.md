@@ -1,3 +1,7 @@
+**Version 1.2.2**
+
+[[images/1_2_2_save.png]]
+
 **Version 1.2.1**
 
 [[images/1_2_1_progress.png]]
