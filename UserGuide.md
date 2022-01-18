@@ -1,3 +1,8 @@
+- [File](#file)
+- [PCB](#pcb)
+    + [PCB entry](#pcb-entry)
+- [Options](#options)
+
 # File
 
 The **File** menu regroups application data that can be dynamically changed. Most of the time a double left click on a record edits it directly in the array, while a right click leads to a context menu appearance allowing to add, edit or remove a record.
@@ -84,5 +89,5 @@ When *No resize* isn't checked, provided *Width* and *Height* values will be use
 * **Default values** defines the values displayed in options or drop-down lists (PCB faults, states or types). You can even customize text and background colors for *PCB states*.
 
 [[images/ug_faults.png]]
-[[images/ug_states.png]]
 [[images/ug_types.png]]
+[[images/ug_states.png]]
